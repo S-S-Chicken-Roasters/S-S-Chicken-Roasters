@@ -231,7 +231,7 @@ document.getElementById('place-order').addEventListener('click', () => {
 
 
     // RESTAURANT WHATSAPP NUMBER
-    const whatsappNumber = '256756470157';
+    const whatsappNumber = '0752938824';
 
     const whatsappURL =
         `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
